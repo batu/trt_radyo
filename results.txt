@@ -1,0 +1,22 @@
+
+================================================================================
+TRANSCRIPTION RESULTS
+================================================================================
+65-70: "Türkiye'nin son pop durak buluşması TRT İzmir radyosu stüdyolarından başlıyor."
+74-86: Programı hazırlayan Solmaz Erkan, Teknik Yönetim'de Korkmaz Koçoğlu ve mikrofonda ben Zelim Ağacan hem yeni hem de hit olmuş şarkılarla karşınızda olacağız 1 saat boyunca.
+94-115: Açılışta biraz eskilere gidiyoruz. 1982 yılında İtalya'da 32 kez düzenlenen Sanremo Müzik Festivali'ni Riccardo Fogli, Story di tutti giorni ile kazanıyor ama gönüllerimizin birincisi yarışmayı ikinci bitiren Albano Romina Power ve şarkısı Felicita oluyordu.
+124-151: Feliçita'nın tarifi 80'li yıllar denince akla gelen şarkıların arasına giriyor. Ne zaman duyulsa mırıldanmak kaçınılmaz oluyordu. İşte o Feliçita yıllar sonra bu kez iki İspanyol aktör Pedro Alonso ve Tristan Uyo'nun yorumuyla tekrar gündemde. Yapacağımız şey radyolarımızın sesini biraz daha açmak çünkü pop rock Feliçita ile başlıyor.
+160-163: "Innocente" arasında insanlar, inanç
+165-168: "Bilmem ki benim rüyalarım zaten benim inancım."
+
+================================================================================
+LLM ANALYSIS
+================================================================================
+## Müzikler
+- 1. Dakika 34. Saniye: Story di tutti giorni - Riccardo Fogli
+- 1. Dakika 34. Saniye: Felicita - Albano Romina Power
+- 2. Dakika 4. Saniye: Felicita - Pedro Alonso ve Tristan Uyo
+- 2. Dakika 40. Saniye: Innocente - Bilinmiyor
+
+## Program Özeti
+Program TRT İzmir radyosundan başlıyor; Solmaz Erkan programı hazırlarken, Teknik Yönetim’de Korkmaz Koçoğlu ve mikrofonda sunucu Zelim Ağacan eşliğinde yeni ve hit olmuş şarkılarla 1 saat boyunca dinleyicilerle buluşacak. Açılış bölümünde geçmişe gidilerek Sanremo Müzik Festivali’nin 1982 kazananı Riccardo Fogli’nin Story di tutti giorni ile hatırlanması ve gönüllerin birincisi olarak Albano Romina Power’ın Felicita şarkısının da popülerliğinin vurgulanması aktarılıyor. Ardından Felicita’nın tarifi ve 80’ler şarkılarının arasına girdiği, pop-rock uyarlamalarının başladığı belirtiliyor; ayrıca iki İspanyol aktör Pedro Alonso ve Tristan Uyo’nun Felicita yorumu dinleyiciye sunuluyor. Programda Innocente adlı bir bölüme de değiniliyor ve bazı sözler söylemler halinde yer alıyor (dinleyiciye ve içerik akışına dair kısa metinler aktarılıyor). Overall olarak, canlı ve dinamik bir açılışla 80’ler ve sonraki dönemlere uzanan pop müzik teması işleniyor.

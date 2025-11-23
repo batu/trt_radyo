@@ -1,0 +1,31 @@
+{
+  "cpu": {
+    "device": "cpu",
+    "timings": {
+      "total_seconds": 46.306193828582764
+    },
+    "memory": {
+      "ram_peak_mb": 8213.4765625,
+      "ram_start_mb": 1246.0078125,
+      "ram_end_mb": 8213.4765625
+    },
+    "success": true,
+    "num_transcripts": 6
+  },
+  "gpu": {
+    "device": "cuda:0",
+    "timings": {
+      "total_seconds": 18.0920307636261
+    },
+    "memory": {
+      "ram_peak_mb": 4693.33203125,
+      "ram_start_mb": 8226.2890625,
+      "ram_end_mb": 4693.33203125,
+      "gpu_peak_mb": 3354.78369140625,
+      "gpu_start_mb": 0.0,
+      "gpu_end_mb": 2880.6748046875
+    },
+    "success": true,
+    "num_transcripts": 6
+  }
+}
